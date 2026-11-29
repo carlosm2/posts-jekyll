@@ -31,7 +31,8 @@ C:\USERS\miusuarie\APPDATA\LOCAL\MICROSOFT\WINDOWS\FONTS
 * pedirá contraseña admin
 
 ## Probar fuente
+{% endhighlight %}
 Abrir cualquier programa como [Gimp](https://www.gimp.org/) o [LibreOffice](https://es.libreoffice.org/) 
 para ver si esta instalada la fuente que acabamos de instalar y probarla.
 
-{% endhighlight %}
+
