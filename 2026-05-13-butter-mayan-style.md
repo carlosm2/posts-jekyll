@@ -4,6 +4,14 @@ title:  "Butter Digital Inclusion - Mayan Style"
 date:   2026-05-13 10:32:00
 categories: likebutter raspberrypi freesoftware guardianproject
 ---
+                  _____
+                 _|[]_|_
+               _/_/=|_\_\_
+             _/_ /==| _\ _\_
+           _/__ /===|_ _\ __\_
+         _/_ _ /====| ___\  __\_
+       _/ __ _/=====|_ ___\ ___ \_
+    _/ ___ _/======| ____ \_  __ \_
 
 # Butter Digital Inclusion - Mayan Style - Fabby, Cacu
 
