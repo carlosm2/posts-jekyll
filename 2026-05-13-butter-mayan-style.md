@@ -13,7 +13,7 @@ categories: likebutter raspberrypi freesoftware guardianproject
        _/ __ _/=====|_ ___\ ___ \_
     _/ ___ _/======| ____ \_  __ \_
 
-# Butter Digital Inclusion - Mayan Style - Fabby, Cacu
+# Butter Digital Inclusion, Mayan Style - Fabby, Cacu
 
 Originally posted at: [https://likebutter.app/blog/butterbox-mayan-style](https://likebutter.app/blog/butterbox-mayan-style)
 
