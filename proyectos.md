@@ -157,7 +157,7 @@ Co author [https://www.derechosdigitales.org/wp-content/uploads/webrtc_en.pdf](h
 * CriptoCards – Digital Defense Material financed by WebWeWant
 Co author - [https://web.archive.org/web/20250430104341/https://criptorally.ranchoelectronico.org/](https://web.archive.org/web/20250430104341/https://criptorally.ranchoelectronico.org/)
 * Cyber-Women - Digital Security Curricula
-Consultancy, Review - [https://cyber-women.com](https://cyber-women.com/)
+Consultancy, Review - [https://cyber-women.com](https://web.archive.org/web/20260320155101/https://www.cyber-women.com/)
   
 ## Galerias
 
