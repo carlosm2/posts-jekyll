@@ -4,6 +4,12 @@ title:  "Instalar fuentes en winbugs 11"
 date:   2026-08-01 12:32:00
 categories: windows windows11 fuentes fonts
 ---
+  (+)(+)
+/      \ 
+\ -==- / 
+ \    / 
+<\/\/\/> 
+/      \
 
 # Instalar fuentes en Windows 11
 
@@ -25,7 +31,7 @@ C:\USERS\miusuarie\APPDATA\LOCAL\MICROSOFT\WINDOWS\FONTS
 * pedirá contraseña admin
 
 ## Probar fuente
-
-Abrir cualquier programa como Gimp o LibreOffice para ver si esta instalada la fuente que acabamos de instalar y probarla.
+Abrir cualquier programa como [Gimp](https://www.gimp.org/) o [LibreOffice](https://es.libreoffice.org/) 
+para ver si esta instalada la fuente que acabamos de instalar y probarla.
 
 {% endhighlight %}
