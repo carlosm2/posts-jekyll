@@ -151,6 +151,8 @@ An index of Free and Open Source Software projects, Distros and Hackerspaces on 
 * Som Energia Mallorca [https://mastodon.economiasocial.org/@SomEnergiaMallorca](https://mastodon.economiasocial.org/@SomEnergiaMallorca)
 * Catalyst Cooperative [https://mastodon.energy/@catalystcoop](https://mastodon.energy/@catalystcoop)
 * La Teulada [https://mastodon.social/@la_teulada](https://mastodon.social/@la_teulada)
+* PopSolutions [https://organica.social/@pop](https://organica.social/@pop)
+* Alquimidia [https://alquimidia.social.br/@rede](https://alquimidia.social.br/@rede)
 
 ## Free Software Projects
 
