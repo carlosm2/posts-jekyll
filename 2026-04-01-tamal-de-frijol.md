@@ -2,7 +2,7 @@
 layout: post
 title:  "Receta de tamal de frijol"
 date:   2026-04-01 10:32:00
-categories: comida mexico prehispanico
+categories: comida mexico tamal
 ---
 
 # Receta de tamal de frijol
