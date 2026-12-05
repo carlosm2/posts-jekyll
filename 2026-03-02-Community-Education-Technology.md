@@ -8,8 +8,9 @@ categories: jaaklac freesoftware digitalautonomy education
 
 Authors: Luis Fernando Arias and Cacu Martínez.
 
-Originally posted at: [https://jaaklac.org/blog/teccomedu-community25/](https://jaaklac.org/blog/teccomedu-community25/)
-Spanish version: 
+* Originally posted at: [https://jaaklac.org/blog/teccomedu-community25/](https://jaaklac.org/blog/teccomedu-community25/)
+
+* Spanish version: [https://jaaklac.org/blog/teccomedu-comunidad25/](https://jaaklac.org/blog/teccomedu-comunidad25/)
 
 This blog summarises the podcast ‘Educational Community Technology: Transforming Digital Autonomy’ (in Spanish) co-hosted by Carlos “cacu” Martínez and Luis Fernando “Luis Fer” Arias, from the Jaaklac Community 2025. Jaaklac researches and promotes Critical Digital Education (CDE) through its Principles of Collaboration and Coexistence. On this occasion, Cacu and Luis Fer reflected on CDE and the issues that motivate them, such as community technology for teaching and learning inside and outside the classroom.
 
