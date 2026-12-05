@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "FIFAfrica 2023 Report"
+title:  "FIFAfrica 2023 Report (EN)"
 date:   2026-05-13 10:32:00
 categories: tanzania fifafrica digitalrights freesoftware guardianproject
 ---
