@@ -54,6 +54,8 @@ e: ¿Qué podemos hacer, como podemos contribuir en una tecnologia comunitaria?
 
 cacu: Tenemos que documentar nuestros procesos en distintas plataformas, escribir y compartir sobre nuestros caminos y experimentación de tecnologias. Podemos aprender y enseñar al consumo critico de las tecnologias, de donde vienen, quienes la producen, bajo que logicas son construidas, de donde vienen los minerales para su producción, que paises y corporaciones estan detrás.
 
+
+--------------------------------------------
 cacu: Mastodon: https://todon.nl/@cacu Página web: https://cacu.tech/
 
 Luis Fer: Página web Conexión Educativa: https://conexioneducativa.org. Página web personal: https://lariasb.com
