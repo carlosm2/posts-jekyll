@@ -62,4 +62,3 @@ cacu: Mastodon: https://todon.nl/@cacu Website: https://cacu.tech/
 Luis Fer: Conexión Educativa website: https://conexioneducativa.org. Personal website: https://lariasb.com
 
 Jaaklac Community 2025 formalises past and new collective actions to close knowledge gaps and social inequalities in the world. Some of the questions we seek to answer revolve around: What are the deficits and advances in education with and about digital technologies? What kind of education promotes understanding of the social, political, economic and environmental implications of digital technologies? What collective actions facilitate our knowledge about democracies and social justice in the digital age?
-Cover-Photo by Random Institute on Unsplash. Design template built with ♥️ by Jan Raasch
