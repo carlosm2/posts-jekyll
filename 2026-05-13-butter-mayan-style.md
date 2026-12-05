@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Butter Digital Inclusion - Mayan Style"
+title:  "Butter Digital Inclusion - Mayan Style (EN)"
 date:   2026-05-13 10:32:00
 categories: likebutter raspberrypi freesoftware guardianproject
 ---
