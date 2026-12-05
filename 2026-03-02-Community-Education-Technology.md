@@ -6,6 +6,18 @@ categories: jaaklac freesoftware digitalautonomy education
 ---
 # Community Education Technology: Transforming Digital Autonomy
 
+       .--.                   .---.
+   .---|__|           .-.     |~~~|
+.--|===|--|_          |_|     |~~~|--.
+|  |===|  |'\     .---!~|  .--|   |--|
+|%%|   |  |.'\    |===| |--|%%|   |  |
+|%%|   |  |\.'\   |   | |__|  |   |  |
+|  |   |  | \  \  |===| |==|  |   |  |
+|  |   |__|  \.'\ |   |_|__|  |~~~|__|
+|  |===|--|   \.'\|===|~|--|%%|~~~|--|
+^--^---'--^    `-'`---^-^--^--^---'--' hjw
+
+
 Authors: Luis Fernando Arias and Cacu Martínez.
 
 * Originally posted at: [https://jaaklac.org/blog/teccomedu-community25/](https://jaaklac.org/blog/teccomedu-community25/)
@@ -55,7 +67,8 @@ cacu: I believe that both inside and outside the classroom, many concepts can be
 ## e. What can we do? How can we contribute to community technology?
 
 cacu: We need to document our processes on different platforms, write and share about our journeys and experimentation with technologies. We can learn and teach critical consumption of technologies: where they come from, who produces them, the logic behind their construction, where the minerals for their production come from, and which countries and corporations are behind them.
-Participate in the Community’s activities!
+
+--------------------------------------------
 
 cacu: Mastodon: https://todon.nl/@cacu Website: https://cacu.tech/
 
