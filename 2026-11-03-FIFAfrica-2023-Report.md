@@ -4,8 +4,12 @@ title:  "FIFAfrica 2023 Report (EN)"
 date:   2026-05-13 10:32:00
 categories: tanzania fifafrica digitalrights freesoftware guardianproject
 ---
-
 # Forum on Internet Freedom in Africa 2023 Report
+
+ |\__/,|   (`\
+ |_ _  |.--.) )
+ ( T   )     /
+(((^_(((/(((_/
 
 Authors: Paul, Happy and Cacu
 
