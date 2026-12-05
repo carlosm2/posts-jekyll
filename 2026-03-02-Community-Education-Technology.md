@@ -15,7 +15,7 @@ categories: jaaklac freesoftware digitalautonomy education
 |  |   |  | \  \  |===| |==|  |   |  |
 |  |   |__|  \.'\ |   |_|__|  |~~~|__|
 |  |===|--|   \.'\|===|~|--|%%|~~~|--|
-^--^---'--^    `-'`---^-^--^--^---'--' hjw
+^--^---'--^    `-'`---^-^--^--^---'--' 
 
 
 Authors: Luis Fernando Arias and Cacu Martínez.
