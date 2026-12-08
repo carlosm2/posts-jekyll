@@ -26,7 +26,8 @@ Publicación original: [https://jaaklac.org/blog/teccomedu-comunidad25/](https:/
 To read in English: [https://jaaklac.org/blog/teccomedu-community25/](https://jaaklac.org/blog/teccomedu-community25/)
 
 Este blog resume el Podcast «Tecnología Comunitaria Educativa: Transformando autonomía digital» co facilitado por Carlos “cacu” Martínez y Luis Fernando “Luis Fer” Arias, de la Comunidad Jaaklac 2025. Jaaklac investiga y promueve la Educación Digital Crítica (EDC) a través de sus Principios de Colaboración y Convivencia. En esta ocasión, cacu y Luis Fer reflexionaron sobre la EDC y los temas que les mueven, como la tecnología comunitaria para la enseñanza y aprendizaje dentro y fuera del aula.
-a. ¿Qué significa para ustedes hablar de “autonomía tecnológica” y en contextos de desigualdad digital?
+
+## a. ¿Qué significa para ustedes hablar de “autonomía tecnológica” y en contextos de desigualdad digital?
 
 cacu: Es una pregunta dificil, sobretodo me gusta que se haya agregado el contexto de desigualdad digital. He sido afortunado de poder experimentar procesos educativos en contextos muy diferentes: plazas publicas, hacklabs, hackerspaces, centros de privación de libertad para adolescentes, centros sociales, universidades publicas y privadas, entre otros espacios.
 
@@ -37,7 +38,8 @@ La autonomía tecnológica también supone el desarrollo y uso de tecnologías p
 Al mismo tiempo, en espacios comunitarios y/o con recursos limitados, en ocasiones es posible hackear dispositivos, software, protocolos y formas de hacer, con el fin de adaptarlos y volverlos más útiles para nosotras y para nuestras comunidades
 
 Luis Fer: Creo que para mí la autonomía tecnológica es aprender a crear nuestra propia tecnología para nuestro objetivos individuales y colectivos, es una forma de contrarrestar la desigualdad digital pues mediante la autonomía tecnológica podemos pensar en nuevas formas de conectividad y de acceso al conocimiento. Es aprender haciendo y en ocasiones rompiendo.
-b. ¿Qué brechas o dependencias buscan transformar con su trabajo educativo en autonomía digital?
+
+## b. ¿Qué brechas o dependencias buscan transformar con su trabajo educativo en autonomía digital?
 
 cacu: El acercamiento, disfrute y aprovechamiento de los dispositivos depende no solo del dispositivo en sí, sino también del tipo de dispositivo. Desafortunadamente, muchos de ellos son muy poco modificables; sin embargo, algunos sí permiten ser intervenidos y pueden transformarse en herramientas mucho más útiles, dándoles así una nueva vida. Entre estos se encuentran routers, computadoras y teléfonos (en menor medida).
 
