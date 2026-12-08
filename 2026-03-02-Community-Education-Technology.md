@@ -1,21 +1,23 @@
 ---
 layout: post
-title:  "Community Education Technology: Transforming Digital Autonomy"
+title:  "Community Education Technology (EN)"
 date:   2026-03-02 12:32:00
 categories: jaaklac freesoftware digitalautonomy education
 ---
-# Community Education Technology: Transforming Digital Autonomy
 
-       .--.                   .---.
-   .---|__|           .-.     |~~~|
-.--|===|--|_          |_|     |~~~|--.
-|  |===|  |'\     .---!~|  .--|   |--|
-|%%|   |  |.'\    |===| |--|%%|   |  |
-|%%|   |  |\.'\   |   | |__|  |   |  |
-|  |   |  | \  \  |===| |==|  |   |  |
-|  |   |__|  \.'\ |   |_|__|  |~~~|__|
-|  |===|--|   \.'\|===|~|--|%%|~~~|--|
-^--^---'--^    `-'`---^-^--^--^---'--' 
+,         ,
+|\\\\ ////|
+| \\\V/// |
+|  |~~~|  |
+|  |===|  |
+|  |j  |  |
+|  | g |  |
+ \ |  s| /
+  \|===|/
+   '---'
+
+
+# Community Education Technology: Transforming Digital Autonomy
 
 
 Authors: Luis Fernando Arias and Cacu Martínez.
