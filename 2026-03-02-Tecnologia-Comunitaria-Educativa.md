@@ -1,19 +1,20 @@
 ---
 layout: post
-title:  "Tecnología Comunitaria Educativa Transformando Autonomía Digital"
+title:  "Tecnología Comunitaria Educativa"
 date:   2026-03-02 12:32:00
 categories: jaaklac softwarelibre autonomiadigital educacion
 ---
-       .--.                   .---.
-   .---|__|           .-.     |~~~|
-.--|===|--|_          |_|     |~~~|--.
-|  |===|  |'\     .---!~|  .--|   |--|
-|%%|   |  |.'\    |===| |--|%%|   |  |
-|%%|   |  |\.'\   |   | |__|  |   |  |
-|  |   |  | \  \  |===| |==|  |   |  |
-|  |   |__|  \.'\ |   |_|__|  |~~~|__|
-|  |===|--|   \.'\|===|~|--|%%|~~~|--|
-^--^---'--^    `-'`---^-^--^--^---'--' 
+
+,         ,
+|\\\\ ////|
+| \\\V/// |
+|  |~~~|  |
+|  |===|  |
+|  |j  |  |
+|  | g |  |
+ \ |  s| /
+  \|===|/
+   '---'
 
 
 # Tecnología Comunitaria Educativa Transformando Autonomía Digital
