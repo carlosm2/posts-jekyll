@@ -62,7 +62,8 @@ Luis Fer: los procesos de enseñanza - aprendizaje deben ser para la vida cotidi
 Cuando hablamos de educación digital es aprender a vivir día a día con las tecnologías digitales sin depender de ellas al 100%, conociendo y comprendiendo como functionan, como se crean y como se reparan.
 
 cacu: Creo que tanto dentro como fuera del aula se pueden entender muchas conceptos, crear, modificar y adaptar tecnologias. La diferencia que veo es que fuera del aula regularmente se tiene mas libertad creativa pero menos recursos y condiciones para la experimentación y aprendizaje
-e: ¿Qué podemos hacer, como podemos contribuir en una tecnologia comunitaria?
+
+## e: ¿Qué podemos hacer, como podemos contribuir en una tecnologia comunitaria?
 
 cacu: Tenemos que documentar nuestros procesos en distintas plataformas, escribir y compartir sobre nuestros caminos y experimentación de tecnologias. Podemos aprender y enseñar al consumo critico de las tecnologias, de donde vienen, quienes la producen, bajo que logicas son construidas, de donde vienen los minerales para su producción, que paises y corporaciones estan detrás.
 
