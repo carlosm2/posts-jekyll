@@ -9,10 +9,10 @@ categories: comida mexico tamal
 
 ## Ingredientes
 
-* Medio kilo de frijol ayecote morado 
+* Medio kilo de frijol ayecote morado. 
 Otros nombres: Ayocote, tecómari, botil, frijolón, patola, tacahuaquetl, frijol torta (Phaseolus coccineus L.) - [https://www.biodiversidad.gob.mx/diversidad/alimentos/frijoles](https://www.biodiversidad.gob.mx/diversidad/alimentos/frijoles)
 * Medio kilo de masa de maíz de tortillas
-  Pueden ir a una tortilleria para conseguir esa masa aun no hecha tortilla.
+  Pueden ir a una tortilleria para conseguir esa masa aun no hecha tortilla, si en sus paises no hay tortillerias se tiene que hacer desde cero: [Masa de maíz nixtamalizado](https://www.mexicoenmicocina.com/como-hacer-masa-de-maiz-nixtamalizado/)
 * Un paquete de hojas de maíz para tamal
 * Opcional (100 gramos de manteca de cerdo), esto le da consistencia y manejo de la masa.
 * Si los quieres hacer vegetarianos utiliza alguna manteca vegetal pero considera que dependiendo del ingrediente que escojas modificara el sabor final.
