@@ -5,6 +5,13 @@ date:   2026-04-01 10:32:00
 categories: comida mexico tamal
 ---
 
+  ;)( ;
+ :----:     o8Oo./
+C|====| ._o8o8o8Oo_.
+ |    |  \========/
+ `----'   `------'
+
+
 # Receta de tamal de frijol
 
 ## Ingredientes
