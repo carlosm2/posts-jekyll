@@ -33,6 +33,7 @@ Sitio Onion: sera el mismo de cacu.tech http://dwtxl2f7x64kp4zhcrhcebixtwb25s446
 * [fanzine2_colibres.pdf](https://cacu.tech/guias/fanzine2_colibres.pdf)
 * [fanzine3_colibres.pdf](https://cacu.tech/guias/fanzine3_colibres.pdf)
 * [CG-_-Manual-Tecnicas_final.pdf](https://cacu.tech/CG-_-Manual-Tecnicas_final.pdf)
+*  version_de_lectura_digital_4698.pdf 
 * [Glosario-Codigo-Violeta-2026.pdf](https://cacu.tech/Glosario-Codigo-Violeta-2026.pdf)
 * [documentacion-difusion-de-imagenes.pdf](https://cacu.tech/guias/documentacion-difusion-de-imagenes.pdf)
 * [guiaentornosdigitales.pdf](https://cacu.tech/guias/guiaentornosdigitales.pdf)
