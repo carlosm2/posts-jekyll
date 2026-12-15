@@ -12,6 +12,7 @@ categories: tanzania fifafrica digitalrights freesoftware guardianproject
 (((^_(((/(((_/
 
 Authors: Paul, Happy and Cacu
+
 Original Publication: [https://guardianproject.info/2023/11/03/fifa2023-report/](https://guardianproject.info/2023/11/03/fifa2023-report/)
 
 [Forum on Internet Freedom in Africa](https://web.archive.org/web/20231102110707/https://internetfreedom.africa/) (FIFAfrica) organized by the Collaboration on International ICT Policy for East and Southern Africa ([CIPESA](https://cipesa.org/)) took place in September 26-29, 2023 in Dar es Salaam, Tanzania at the Hyatt Regency Hotel.
