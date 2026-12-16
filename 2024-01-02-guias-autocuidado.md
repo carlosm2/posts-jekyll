@@ -22,6 +22,8 @@ Repositorio Nextcloud en May First Movement Coop:
 
 Sitio Onion: sera el mismo de cacu.tech http://dwtxl2f7x64kp4zhcrhcebixtwb25s446pvmxgnqdjrmzeelgwyha5yd.onion/guias
 
+*Temporalmente fuera de linea*
+
 * [Taking-care-of-us-Spanish.pdf](https://cacu.tech/guias/Taking-care-of-us-Spanish.pdf)
 * [kit_id_versionfinal_por_andamosflotando2023.pdf](https://cacu.tech/guias/kit_id_versionfinal_por_andamosflotando2023.pdf)
 * [EMA-editorial.pdf](https://cacu.tech/guias/EMA-editorial.pdf)
