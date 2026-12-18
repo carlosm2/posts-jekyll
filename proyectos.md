@@ -13,7 +13,7 @@ permalink: /proyectos/
 
 Colaboro en diversos proyectos y colectivos que trabajan por una tecnología libre y abierta, fortalecen la seguridad digital, fomentan el cuidado colectivo y luchan por la justicia climática.
 
-I colaborate in various projects and collectives that work toward free and open technology, strengthen digital security, promote collective care, and advocate for climate justice.
+I contribute to projects and collectives that build free and open technology, strengthen digital security, practice collective care, and fight for climate justice.
 
 ## Github Gitlab
 
@@ -51,9 +51,10 @@ I colaborate in various projects and collectives that work toward free and open 
 * Tails: [https://tails.net/](https://tails.net/)
 * Tails Weblate User: [https://translate.tails.net/user/cacu/](https://translate.tails.net/user/cacu/)
 * Tails Reveal Slides: [https://cacu.tech/tails/](https://cacu.tech/tails/)
+* Outreach, Training en diversas ocasiones: [https://web.archive.org/web/20220131032543/https://tails.boum.org/news/report_2019_04/](https://web.archive.org/web/20220131032543/https://tails.boum.org/news/report_2019_04/)
 * Localización / Localization:
   [https://translate.tails.net/user/cacu/](https://translate.tails.net/user/cacu/) . [https://hosted.weblate.org/user/cacu/](https://hosted.weblate.org/user/cacu)
-* Video peertube sobre actualización via clonación: [https://fediverse.tv/w/7Wbimi2VKNadJkWZNvnUsq](https://fediverse.tv/w/7Wbimi2VKNadJkWZNvnUsq)
+* Video peertube sobre actualización vía clonación: [https://fediverse.tv/w/7Wbimi2VKNadJkWZNvnUsq](https://fediverse.tv/w/7Wbimi2VKNadJkWZNvnUsq)
 * Mas notas sobre mi colaboración en Tails: [https://cacu.tech/softwarelibre,/l10n,/privacidad,/tails/2022/12/11/colaboracion-tails.html](https://cacu.tech/softwarelibre,/l10n,/privacidad,/tails/2022/12/11/colaboracion-tails.html)
 
 ## The Tor Project
