@@ -80,7 +80,7 @@ I contribute to projects and collectives that build free and open technology, st
 ## May First Movement Technology
 
 * Coop Main Site: [https://mayfirst.coop/en/](https://mayfirst.coop/en/)
-* Board Member: [https://mayfirst.coop/en/who/](https://mayfirst.coop/en/who/)
+* Elected Board Member 2025-2028:: [https://mayfirst.coop/en/who/](https://mayfirst.coop/en/who/)
 * Usuario Discourse MayFirst [https://comment.mayfirst.org/u/carlosm/summary](https://comment.mayfirst.org/u/carlosm/summary)
 * Participo en la traducción y actualización de la documentación de ayuda / I contribute to translate and improve the help pages: [https://help.mayfirst.org/en/home](https://help.mayfirst.org/en/home)
 
@@ -124,7 +124,7 @@ Fui cofundador de este hackerspace y participé activamente en él durante nueve
 * [https://alambique.org/hackmitin/hackmitin-wiki](https://alambique.org/hackmitin/hackmitin-wiki)
 * [https://hackmitin.espora.org/](https://hackmitin.espora.org)
 
-## Fichas de busqueda de personas desaparecidas
+## Fichas de búsqueda de personas desaparecidas
 
 I created and manage two channels dedicated to sharing missing persons profiles from México: one on [Telegram](https://t.me/busquedapersonasMx) and another on [Mastodon]((https://mast.lat/@busquedamx)). I regularly review and update the published profiles, which are automatically removed from both platforms after three months or once the person is found.
 
