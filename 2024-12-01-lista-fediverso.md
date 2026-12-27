@@ -154,6 +154,7 @@ An index of Free and Open Source Software projects, Distros and Hackerspaces on 
 * PopSolutions [https://organica.social/@pop](https://organica.social/@pop)
 * Alquimidia [https://alquimidia.social.br/@rede](https://alquimidia.social.br/@rede)
 * Arç Cooperativa [https://mastodon.social/@arc_coop](https://mastodon.social/@arc_coop)
+* Colectic [https://mastodon.social/@colectic_coop](https://mastodon.social/@colectic_coop)
 * Fundacomunes [https://mastodon.social/@fundadeloscomunes](https://mastodon.social/@fundadeloscomunes)
 
 ## Free Software Projects
