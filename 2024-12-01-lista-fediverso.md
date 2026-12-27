@@ -155,6 +155,9 @@ An index of Free and Open Source Software projects, Distros and Hackerspaces on 
 * Alquimidia [https://alquimidia.social.br/@rede](https://alquimidia.social.br/@rede)
 * Arç Cooperativa [https://mastodon.social/@arc_coop](https://mastodon.social/@arc_coop)
 * Colectic [https://mastodon.social/@colectic_coop](https://mastodon.social/@colectic_coop)
+* Candela Cooperativa [https://mastodon.social/@candelacooperativa](https://mastodon.social/@candelacooperativa)
+* NUS Cooperativa [https://mastodon.social/@nuscooperativa](https://mastodon.social/@nuscooperativa)
+* Cooperasec [https://mastodon.economiasocial.org/@cooperasec](https://mastodon.economiasocial.org/@cooperasec)
 * Fundacomunes [https://mastodon.social/@fundadeloscomunes](https://mastodon.social/@fundadeloscomunes)
 
 ## Free Software Projects
