@@ -140,7 +140,7 @@ An index of Free and Open Source Software projects, Distros and Hackerspaces on 
 * Xarxa Ateneus Cooperatius XAC [https://mastodon.social/@AteneusCoopCat](https://mastodon.social/@AteneusCoopCat)
 * La Manufacture coopérative [https://mastodon.social/@manucoop](https://mastodon.social/@manucoop)
 * TeleCoop [https://framapiaf.org/@telecoop](https://framapiaf.org/@telecoop)
-* SILICOOP [https://mastodon.tetaneutral.net/@silicoop](https://mastodon.tetaneutral.net/@silicoop)
+* Silicoop [https://mastodon.tetaneutral.net/@silicoop](https://mastodon.tetaneutral.net/@silicoop)
 * Les-Tilleuls.coop [https://mastodon.online/@cooptilleuls](https://mastodon.online/@cooptilleuls)
 * La Turbine.coop [https://piaille.fr/@TurbineCoop](https://piaille.fr/@TurbineCoop)
 * Ouvaton Coop [https://mastodon.ouvaton.coop/@ouvaton](https://mastodon.ouvaton.coop/@ouvaton)
@@ -158,6 +158,11 @@ An index of Free and Open Source Software projects, Distros and Hackerspaces on 
 * Candela Cooperativa [https://mastodon.social/@candelacooperativa](https://mastodon.social/@candelacooperativa)
 * NUS Cooperativa [https://mastodon.social/@nuscooperativa](https://mastodon.social/@nuscooperativa)
 * Cooperasec [https://mastodon.economiasocial.org/@cooperasec](https://mastodon.economiasocial.org/@cooperasec)
+* Abrapalabra Cooperativa [https://mastodon.social/@abrapalabra_cooperativa](https://mastodon.social/@abrapalabra_cooperativa)
+* La Raposa Coop [https://mastodon.social/@laraposapoblesec](https://mastodon.social/@laraposapoblesec)
+* La Rachola cooperativa [https://mastodon.social/@larachola](https://mastodon.social/@larachola)
+* Kosmos Cooperative [https://kosmos.social/@kosmos](https://kosmos.social/@kosmos)
+* Yaal Coop [@yaal@toot.aquilenet.fr](@yaal@toot.aquilenet.fr)
 * Fundacomunes [https://mastodon.social/@fundadeloscomunes](https://mastodon.social/@fundadeloscomunes)
 
 ## Free Software Projects
