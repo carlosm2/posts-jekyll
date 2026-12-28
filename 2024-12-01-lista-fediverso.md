@@ -167,6 +167,8 @@ An index of Free and Open Source Software projects, Distros and Hackerspaces on 
 * Magranes Cooperativa [https://mastodon.economiasocial.org/@magranes](https://mastodon.economiasocial.org/@magranes)
 * Cooperativa LibreCoop [https://mastodon.social/@librecoop](https://mastodon.social/@librecoop)
 * Lawal Coop [https://rebel.ar/@lawal](https://rebel.ar/@lawal)
+* LaBuhardillaCoop [https://masto.es/@LaBuhardillacoop](https://masto.es/@LaBuhardillacoop)
+* Red Vivienda Cooperativa [https://mastodon.economiasocial.org/@redviviendacooperativa](https://mastodon.economiasocial.org/@redviviendacooperativa)
 * Fundacomunes [https://mastodon.social/@fundadeloscomunes](https://mastodon.social/@fundadeloscomunes)
 
 ## Free Software Projects
