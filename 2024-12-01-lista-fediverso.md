@@ -163,6 +163,8 @@ An index of Free and Open Source Software projects, Distros and Hackerspaces on 
 * La Rachola cooperativa [https://mastodon.social/@larachola](https://mastodon.social/@larachola)
 * Kosmos Cooperative [https://kosmos.social/@kosmos](https://kosmos.social/@kosmos)
 * Yaal Coop [@yaal@toot.aquilenet.fr](@yaal@toot.aquilenet.fr)
+* +Educació Cooperativa [https://mastodon.economiasocial.org/@meseducoop](https://mastodon.economiasocial.org/@meseducoop)
+* Les-Tilleuls coop [https://mastodon.online/@cooptilleuls](https://mastodon.online/@cooptilleuls) 
 * Fundacomunes [https://mastodon.social/@fundadeloscomunes](https://mastodon.social/@fundadeloscomunes)
 
 ## Free Software Projects
