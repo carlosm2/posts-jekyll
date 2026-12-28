@@ -141,7 +141,6 @@ An index of Free and Open Source Software projects, Distros and Hackerspaces on 
 * La Manufacture coopérative [https://mastodon.social/@manucoop](https://mastodon.social/@manucoop)
 * TeleCoop [https://framapiaf.org/@telecoop](https://framapiaf.org/@telecoop)
 * Silicoop [https://mastodon.tetaneutral.net/@silicoop](https://mastodon.tetaneutral.net/@silicoop)
-* Les-Tilleuls.coop [https://mastodon.online/@cooptilleuls](https://mastodon.online/@cooptilleuls)
 * La Turbine.coop [https://piaille.fr/@TurbineCoop](https://piaille.fr/@TurbineCoop)
 * Ouvaton Coop [https://mastodon.ouvaton.coop/@ouvaton](https://mastodon.ouvaton.coop/@ouvaton)
 * Village One Cooperative [https://toot.village.one/@VillageOneCoop](https://toot.village.one/@VillageOneCoop)
@@ -164,7 +163,10 @@ An index of Free and Open Source Software projects, Distros and Hackerspaces on 
 * Kosmos Cooperative [https://kosmos.social/@kosmos](https://kosmos.social/@kosmos)
 * Yaal Coop [@yaal@toot.aquilenet.fr](@yaal@toot.aquilenet.fr)
 * +Educació Cooperativa [https://mastodon.economiasocial.org/@meseducoop](https://mastodon.economiasocial.org/@meseducoop)
-* Les-Tilleuls coop [https://mastodon.online/@cooptilleuls](https://mastodon.online/@cooptilleuls) 
+* Les-Tilleuls coop [https://mastodon.online/@cooptilleuls](https://mastodon.online/@cooptilleuls)
+* Magranes Cooperativa [https://mastodon.economiasocial.org/@magranes](https://mastodon.economiasocial.org/@magranes)
+* Cooperativa LibreCoop [https://mastodon.social/@librecoop](https://mastodon.social/@librecoop)
+* Lawal Coop [https://rebel.ar/@lawal](https://rebel.ar/@lawal)
 * Fundacomunes [https://mastodon.social/@fundadeloscomunes](https://mastodon.social/@fundadeloscomunes)
 
 ## Free Software Projects
