@@ -170,6 +170,9 @@ An index of Free and Open Source Software projects, Distros and Hackerspaces on 
 * LaBuhardillaCoop [https://masto.es/@LaBuhardillacoop](https://masto.es/@LaBuhardillacoop)
 * Red Vivienda Cooperativa [https://mastodon.economiasocial.org/@redviviendacooperativa](https://mastodon.economiasocial.org/@redviviendacooperativa)
 * Fundacomunes [https://mastodon.social/@fundadeloscomunes](https://mastodon.social/@fundadeloscomunes)
+* REAS Euskadi [https://mastodon.economiasocial.org/@reaseuskadi](https://mastodon.economiasocial.org/@reaseuskadi)
+* EnergÉtica Coop [https://mastodon.economiasocial.org/@energetica](https://mastodon.economiasocial.org/@energetica)
+* Federació Coopsconsum [https://mastodon.social/@coopsconsum](https://mastodon.social/@coopsconsum)
 
 ## Free Software Projects
 
