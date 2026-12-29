@@ -173,6 +173,12 @@ An index of Free and Open Source Software projects, Distros and Hackerspaces on 
 * REAS Euskadi [https://mastodon.economiasocial.org/@reaseuskadi](https://mastodon.economiasocial.org/@reaseuskadi)
 * EnergÉtica Coop [https://mastodon.economiasocial.org/@energetica](https://mastodon.economiasocial.org/@energetica)
 * Federació Coopsconsum [https://mastodon.social/@coopsconsum](https://mastodon.social/@coopsconsum)
+* Goiener Kooperatiba [https://mastodon.eus/@goiener](https://mastodon.eus/@goiener)
+* Cooperativa EITA [https://organica.social/@eita](https://organica.social/@eita)
+* We Are Open Co-op [https://mastodon.social/@weareopencoop](https://mastodon.social/@weareopencoop)
+* Solabria cooperativa [https://social.nuberu.org/@SOLABRIA](https://social.nuberu.org/@SOLABRIA)
+* Dublin Food Co-op [https://mastodon.ie/@dublinfoodcoop]()
+* Mutualism Co-op [https://kolektiva.social/@MutualismCoop](https://kolektiva.social/@MutualismCoop)
 
 ## Free Software Projects
 
